@@ -1,13 +1,15 @@
 'use client';
 
 import { SpeedInsights } from '@vercel/speed-insights/next';
-import { CheckSquare, Newspaper, Wallet, Mail, Github, Linkedin, MessageCircle, Briefcase, FileText, Users, Shield, Building2, TrendingDown, Search } from 'lucide-react';
+import { CheckSquare, Newspaper, Wallet, Mail, Github, Linkedin, MessageCircle, Briefcase, FileText, Users, Shield, Building2, TrendingDown, Search, X, ChevronRight } from 'lucide-react';
 import Image from 'next/image';
+import { useState } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import LanguageToggle from '@/components/LanguageToggle';
 
 export default function Home() {
     const { t } = useLanguage();
+    const [seoModalOpen, setSeoModalOpen] = useState(false);
 
     return (
         <main className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-800 text-white">
@@ -212,7 +214,7 @@ export default function Home() {
                                     <span className="text-xs px-2 py-1 bg-blue-600/20 text-blue-400 rounded">Local Storage</span>
                                 </div>
                                 <div className="flex gap-4">
-                                    <a href="https://github.com/Rock-Code-Brutal/-todo-free" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
+                                    <a href="https://github.com/Rock-Sole-Engineer/todo-free" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
                                         {t.projects.todoFree.github}
                                     </a>
                                     <a href="https://todo-free.vercel.app" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
@@ -239,7 +241,7 @@ export default function Home() {
                                     <span className="text-xs px-2 py-1 bg-gray-600/20 text-gray-400 rounded">Backend</span>
                                 </div>
                                 <div className="flex gap-4">
-                                    <a href="https://github.com/Rock-Code-Brutal/RockBlog" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
+                                    <a href="https://github.com/Rock-Sole-Engineer/RockBlog" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
                                         {t.projects.rockBlog.github}
                                     </a>
                                     <span className="text-sm text-gray-500 cursor-not-allowed">
@@ -266,7 +268,7 @@ export default function Home() {
                                     <span className="text-xs px-2 py-1 bg-gray-600/20 text-gray-400 rounded">Backend</span>
                                 </div>
                                 <div className="flex gap-4">
-                                    <a href="https://github.com/Rock-Code-Brutal/ExpenseTracker" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
+                                    <a href="https://github.com/Rock-Sole-Engineer/ExpenseTracker" target="_blank" className="text-sm text-blue-400 hover:text-blue-300">
                                         {t.projects.expenseTracker.github}
                                     </a>
                                     <span className="text-sm text-gray-500 cursor-not-allowed">
@@ -311,9 +313,18 @@ export default function Home() {
                                     <span className="text-xs px-2 py-1 bg-slate-600/20 text-slate-300 rounded border border-slate-600/30">.htaccess</span>
                                     <span className="text-xs px-2 py-1 bg-red-600/20 text-red-400 rounded border border-red-600/30">Disavow</span>
                                 </div>
-                                <div className="flex items-center gap-2 text-sm font-semibold text-green-400 border-t border-gray-700 pt-3">
-                                    <TrendingDown size={16} />
-                                    <span>{t.projects.seoRecovery.result}</span>
+                                <div className="flex items-center justify-between border-t border-gray-700 pt-3">
+                                    <div className="flex items-center gap-2 text-sm font-semibold text-green-400">
+                                        <TrendingDown size={16} />
+                                        <span>{t.projects.seoRecovery.result}</span>
+                                    </div>
+                                    <button
+                                        onClick={() => setSeoModalOpen(true)}
+                                        className="flex items-center gap-1 text-xs px-3 py-1.5 bg-green-600/20 text-green-400 border border-green-600/40 rounded-full hover:bg-green-600/30 transition-colors duration-200"
+                                    >
+                                        {t.projects.seoRecovery.caseStudyBtn}
+                                        <ChevronRight size={12} />
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -347,7 +358,7 @@ export default function Home() {
 
                         {/* GitHub */}
                         <a
-                            href="https://github.com/Rock-Code-Brutal"
+                            href="https://github.com/Rock-Sole-Engineer"
                             target="_blank"
                             className="bg-gray-800/50 p-6 rounded-lg text-center backdrop-blur-sm hover:scale-105 transition-transform duration-300 group"
                         >
@@ -355,7 +366,7 @@ export default function Home() {
                                 <Github className="text-purple-400 group-hover:animate-pulse" size={48} strokeWidth={1.5} />
                             </div>
                             <h3 className="font-semibold mb-1">{t.contact.github}</h3>
-                            <p className="text-sm text-gray-400">Rock-Code-Brutal</p>
+                            <p className="text-sm text-gray-400">Rock-Sole-Engineer</p>
                         </a>
 
                         {/* LinkedIn */}
@@ -396,6 +407,84 @@ export default function Home() {
                     </div>
                 </section>
             </div>
+            {/* SEO Case Study Modal */}
+            {seoModalOpen && (
+                <div
+                    className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+                    onClick={() => setSeoModalOpen(false)}
+                >
+                    <div
+                        className="relative bg-gray-900 border border-green-600/30 rounded-xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl"
+                        onClick={(e) => e.stopPropagation()}
+                    >
+                        {/* Header */}
+                        <div className="sticky top-0 bg-gray-900 border-b border-gray-700 p-5 flex items-start justify-between z-10">
+                            <div>
+                                <span className="text-xs px-2 py-1 bg-green-500/20 text-green-400 border border-green-500/30 rounded-full font-bold">{t.projects.seoRecovery.badge}</span>
+                                <h3 className="text-xl font-bold mt-2 text-transparent bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text">{t.seoModal.title}</h3>
+                                <p className="text-xs text-gray-400 mt-1">{t.seoModal.subtitle}</p>
+                            </div>
+                            <button onClick={() => setSeoModalOpen(false)} className="text-gray-400 hover:text-white transition-colors ml-4 mt-1">
+                                <X size={20} />
+                            </button>
+                        </div>
+
+                        <div className="p-5 space-y-5">
+                            {/* GSC Screenshot */}
+                            <div className="relative h-48 rounded-lg overflow-hidden border border-gray-700 cursor-pointer" onClick={() => window.open('/gsc.jpeg', '_blank')}>
+                                <Image src="/gsc.jpeg" alt="GSC evidence" fill className="object-cover object-top" />
+                                <div className="absolute inset-0 bg-black/30 flex items-end p-3">
+                                    <span className="text-xs text-white/70">{t.seoModal.imgCaption}</span>
+                                </div>
+                            </div>
+
+                            {/* Problem */}
+                            <div>
+                                <h4 className="text-sm font-bold text-red-400 uppercase tracking-wider mb-2">{t.seoModal.problemTitle}</h4>
+                                <div className="bg-red-950/30 border border-red-800/30 rounded-lg p-4 space-y-1">
+                                    <p className="text-sm text-gray-300">{t.seoModal.problemDate}</p>
+                                    <p className="text-2xl font-black text-red-400">19,979</p>
+                                    <p className="text-xs text-gray-400">{t.seoModal.problemDesc}</p>
+                                </div>
+                            </div>
+
+                            {/* Actions */}
+                            <div>
+                                <h4 className="text-sm font-bold text-yellow-400 uppercase tracking-wider mb-2">{t.seoModal.actionsTitle}</h4>
+                                <ul className="space-y-1.5">
+                                    {t.seoModal.actions.map((action: string, i: number) => (
+                                        <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                                            <span className="text-green-400 mt-0.5 shrink-0">✓</span>
+                                            {action}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+
+                            {/* Security Stats */}
+                            <div>
+                                <h4 className="text-sm font-bold text-blue-400 uppercase tracking-wider mb-2">{t.seoModal.securityTitle}</h4>
+                                <div className="grid grid-cols-2 gap-3">
+                                    {t.seoModal.stats.map((stat: {label: string, value: string, sub: string}, i: number) => (
+                                        <div key={i} className="bg-gray-800/60 rounded-lg p-3 border border-gray-700">
+                                            <p className="text-lg font-black text-green-400">{stat.value}</p>
+                                            <p className="text-xs font-semibold text-gray-300">{stat.label}</p>
+                                            <p className="text-xs text-gray-500">{stat.sub}</p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+
+                            {/* Status */}
+                            <div className="bg-green-950/30 border border-green-800/30 rounded-lg p-4">
+                                <h4 className="text-sm font-bold text-green-400 uppercase tracking-wider mb-1">{t.seoModal.statusTitle}</h4>
+                                <p className="text-sm text-gray-300">{t.seoModal.statusDesc}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            )}
+
             <SpeedInsights />
         </main>
     );

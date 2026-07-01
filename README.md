@@ -1,6 +1,6 @@
 # 🚀 Rocky's Portfolio
 
-A modern, responsive portfolio website built with Next.js 15, React 19, and TypeScript. Features bilingual support (English/Indonesian) with dynamic language switching.
+A modern, responsive portfolio website built with Next.js 16, React 19, and TypeScript. Features bilingual support (English/Indonesian) with dynamic language switching.
 
 ## ✨ Features
 
@@ -13,7 +13,7 @@ A modern, responsive portfolio website built with Next.js 15, React 19, and Type
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Next.js 15 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS 4
 - **Icons**: Lucide React
@@ -44,7 +44,7 @@ This project is open source and available for educational purposes.
 ## 👤 Author
 
 **Rocky Kho**
-- GitHub: [@Rock-Code-Brutal](https://github.com/Rock-Code-Brutal)
+- GitHub: [@Rock-Sole-Engineer](https://github.com/Rock-Sole-Engineer)
 - LinkedIn: [rocky-kho-75aa40294](https://www.linkedin.com/in/rocky-kho-75aa40294/)
 - Email: rockerbest06@gmail.com
 
