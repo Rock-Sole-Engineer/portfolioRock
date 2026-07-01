@@ -84,7 +84,7 @@ export default function Home() {
                         </p>
                         <div className="flex gap-4 mt-6">
                             <a
-                                href="mailto:rockerbest06@gmail.com?subject=Request%20CV%20-%20Rocky%20Portfolio&body=Hi%20Rocky,%0A%0AI'm%20interested%20in%20your%20CV%20and%20would%20like%20to%20know%20more%20about%20your%20experience.%0A%0AThank%20you!"
+                                href="mailto:RockCher31@proton.me?subject=Request%20CV%20-%20Rocky%20Portfolio&body=Hi%20Rocky,%0A%0AI'm%20interested%20in%20your%20CV%20and%20would%20like%20to%20know%20more%20about%20your%20experience.%0A%0AThank%20you!"
                                 className="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors inline-flex items-center gap-2 text-center"
                             >
                                 <FileText size={18} />
@@ -346,14 +346,14 @@ export default function Home() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
                         {/* Email */}
                         <a
-                            href="mailto:rockerbest06@gmail.com"
+                            href="mailto:RockCher31@proton.me"
                             className="bg-gray-800/50 p-6 rounded-lg text-center backdrop-blur-sm hover:scale-105 transition-transform duration-300 group"
                         >
                             <div className="flex justify-center mb-3">
                                 <Mail className="text-blue-400 group-hover:animate-bounce" size={48} strokeWidth={1.5} />
                             </div>
                             <h3 className="font-semibold mb-1">{t.contact.email}</h3>
-                            <p className="text-sm text-gray-400">rockerbest06@gmail.com</p>
+                            <p className="text-sm text-gray-400">RockCher31@proton.me</p>
                         </a>
 
                         {/* GitHub */}
@@ -398,7 +398,7 @@ export default function Home() {
                     {/* CTA Button */}
                     <div className="text-center mt-8">
                         <a
-                            href="mailto:rockerbest06@gmail.com"
+                            href="mailto:RockCher31@proton.me"
                             className="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg font-semibold hover:from-blue-700 hover:to-purple-700 transition-all duration-300 transform hover:scale-105"
                         >
                             <Briefcase size={20} />

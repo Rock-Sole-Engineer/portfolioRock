@@ -46,5 +46,5 @@ This project is open source and available for educational purposes.
 **Rocky Kho**
 - GitHub: [@Rock-Sole-Engineer](https://github.com/Rock-Sole-Engineer)
 - LinkedIn: [rocky-kho-75aa40294](https://www.linkedin.com/in/rocky-kho-75aa40294/)
-- Email: rockerbest06@gmail.com
+- Email: RockCher31@proton.me
 
