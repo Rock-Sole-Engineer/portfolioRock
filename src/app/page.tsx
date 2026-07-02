@@ -180,9 +180,9 @@ export default function Home() {
                                     {t.projects.bpr.description}
                                 </p>
                                 <div className="flex flex-wrap gap-2 mb-4">
-                                    <span className="text-xs px-2 py-1 bg-slate-600/20 text-slate-300 rounded border border-slate-600/30">Next.js 15</span>
-                                    <span className="text-xs px-2 py-1 bg-blue-600/20 text-blue-400 rounded border border-blue-600/30">React 19</span>
-                                    <span className="text-xs px-2 py-1 bg-blue-500/20 text-blue-300 rounded border border-blue-500/30">TypeScript</span>
+                                    <span className="text-xs px-2 py-1 bg-cyan-600/20 text-cyan-400 rounded border border-cyan-600/30">React 19</span>
+                                    <span className="text-xs px-2 py-1 bg-green-600/20 text-green-400 rounded border border-green-600/30">Vite</span>
+                                    <span className="text-xs px-2 py-1 bg-purple-600/20 text-purple-400 rounded border border-purple-600/30">Supabase</span>
                                     <span className="text-xs px-2 py-1 bg-cyan-600/20 text-cyan-400 rounded border border-cyan-600/30">Tailwind CSS</span>
                                     <span className="text-xs px-2 py-1 bg-yellow-600/20 text-yellow-400 rounded border border-yellow-600/30">OJK Compliant</span>
                                 </div>
