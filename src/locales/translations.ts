@@ -81,7 +81,7 @@ export const translations = {
     },
     seoModal: {
       title: "SEO Spam Recovery — Case Study",
-      subtitle: "BPR Dumai Kapital Lestari · January – May 2026",
+      subtitle: "BPR Dumai Kapital Lestari · January – May 2026 · Resolved",
       imgCaption: "Google Search Console — spam index coverage graph (click to enlarge)",
       problemTitle: "Initial Problem",
       problemDate: "Discovered: 10 January 2026",
@@ -105,7 +105,7 @@ export const translations = {
         { label: "Service Downtime", value: "0", sub: "during remediation" },
       ],
       statusTitle: "Current Status",
-      statusDesc: "Google is still in the process of removing remaining spam pages from its index. Estimated full completion: June 2026. Website running normally for customers and staff throughout the process.",
+      statusDesc: "Spam index successfully cleared. Google has removed the vast majority of spam pages from search results. Website remains fully operational for customers and staff with zero security incidents.",
     },
     contact: {
       title: "Let's Connect!",
@@ -201,7 +201,7 @@ export const translations = {
     },
     seoModal: {
       title: "SEO Spam Recovery — Case Study",
-      subtitle: "BPR Dumai Kapital Lestari · Januari – Mei 2026",
+      subtitle: "BPR Dumai Kapital Lestari · Januari – Mei 2026 · Selesai",
       imgCaption: "Google Search Console — grafik cakupan indeks spam (klik untuk perbesar)",
       problemTitle: "Masalah Awal",
       problemDate: "Ditemukan: 10 Januari 2026",
@@ -225,7 +225,7 @@ export const translations = {
         { label: "Downtime Layanan", value: "0", sub: "selama proses" },
       ],
       statusTitle: "Status Terkini",
-      statusDesc: "Google masih dalam proses menghapus sisa halaman spam dari indeksnya. Estimasi selesai penuh: Juni 2026. Website berjalan normal untuk nasabah dan staf selama proses berlangsung.",
+      statusDesc: "Indeks spam berhasil dibersihkan. Google telah menghapus sebagian besar halaman spam dari hasil pencarian. Website tetap beroperasi penuh untuk nasabah dan staf tanpa insiden keamanan.",
     },
     contact: {
       title: "Mari Terhubung!",
