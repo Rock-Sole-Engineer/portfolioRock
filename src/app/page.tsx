@@ -172,7 +172,7 @@ export default function Home() {
                     <h2 className="text-3xl font-bold mb-6 text-center">
                         {t.skills.title}
                     </h2>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                         {/* Frontend Skills */}
                         <div className="bg-gray-800/50 rounded-lg p-6 backdrop-blur-sm">
                             <h3 className="text-xl font-semibold mb-4 text-blue-400">
@@ -198,6 +198,23 @@ export default function Home() {
                                 <span className="px-3 py-1.5 bg-green-600/20 text-green-400 border border-green-600/30 rounded-lg text-sm font-medium">Node.js</span>
                                 <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">MySQL</span>
                                 <span className="px-3 py-1.5 bg-blue-600/20 text-blue-400 border border-blue-600/30 rounded-lg text-sm font-medium">REST API</span>
+                            </div>
+                        </div>
+
+                        {/* Infrastructure Skills */}
+                        <div className="bg-gray-800/50 rounded-lg p-6 backdrop-blur-sm">
+                            <h3 className="text-xl font-semibold mb-4 text-orange-400">
+                                {t.skills.infrastructure}
+                            </h3>
+                            <div className="flex flex-wrap gap-2">
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">cPanel</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">Apache</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">.htaccess</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">Fail2ban</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">mod_evasive</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">DNS</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">Networking</span>
+                                <span className="px-3 py-1.5 bg-orange-600/20 text-orange-400 border border-orange-600/30 rounded-lg text-sm font-medium">Backup & Recovery</span>
                             </div>
                         </div>
 
@@ -235,16 +252,27 @@ export default function Home() {
                                     <h3 className="text-xl font-semibold text-transparent bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text">
                                         {t.projects.bpr.title}
                                     </h3>
-                                    <span className="text-xs px-2 py-1 bg-yellow-600/20 text-yellow-400 border border-yellow-600/30 rounded-full">
+                                    <span className="text-xs bg-yellow-600/20 text-yellow-400 border border-yellow-600/30 rounded-full">
                                         {t.projects.bpr.confidential}
                                     </span>
                                 </div>
                                 <p className="text-xs text-yellow-400/80 font-medium mb-3">
                                     🏛️ {t.projects.bpr.subtitle}
                                 </p>
-                                <p className="text-gray-400 text-sm mb-4 leading-relaxed">
-                                    {t.projects.bpr.description}
-                                </p>
+                                <div className="space-y-1.5 mb-4">
+                                    <p className="flex items-start gap-2 text-sm text-gray-300">
+                                        <span className="text-yellow-400 shrink-0 mt-0.5">▹</span>
+                                        {t.projects.bpr.desc1}
+                                    </p>
+                                    <p className="flex items-start gap-2 text-sm text-gray-300">
+                                        <span className="text-yellow-400 shrink-0 mt-0.5">▹</span>
+                                        {t.projects.bpr.desc2}
+                                    </p>
+                                    <p className="flex items-start gap-2 text-sm text-gray-300">
+                                        <span className="text-yellow-400 shrink-0 mt-0.5">▹</span>
+                                        {t.projects.bpr.desc3}
+                                    </p>
+                                </div>
                                 <div className="flex flex-wrap gap-2 mb-4">
                                     <span className="text-xs px-2 py-1 bg-cyan-600/20 text-cyan-400 rounded border border-cyan-600/30">React 19</span>
                                     <span className="text-xs px-2 py-1 bg-green-600/20 text-green-400 rounded border border-green-600/30">Vite</span>
@@ -475,6 +503,18 @@ export default function Home() {
                             <Briefcase size={20} />
                             {t.contact.cta}
                         </a>
+                    </div>
+
+                    {/* Availability */}
+                    <div className="text-center mt-8">
+                        <p className="text-sm text-gray-400 mb-3">{t.contact.availability}:</p>
+                        <div className="flex flex-wrap justify-center gap-2">
+                            {t.contact.availableItems.map((item: string, i: number) => (
+                                <span key={i} className="px-3 py-1.5 bg-green-600/20 text-green-400 border border-green-600/30 rounded-lg text-sm font-medium">
+                                    ✓ {item}
+                                </span>
+                            ))}
+                        </div>
                     </div>
                 </section>
             </div>

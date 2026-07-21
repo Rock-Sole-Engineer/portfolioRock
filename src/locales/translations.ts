@@ -10,13 +10,13 @@ export const translations = {
     },
     hero: {
       greeting: "Hi, I'm Rocky",
-      title: "IT Support Engineer",
-      subtitle: "Automation · AI-Assisted Development · Infrastructure",
+      title: "IT Infrastructure Engineer",
+      subtitle: "Infrastructure · Automation · AI-Assisted Development",
     },
     about: {
       title: "About Me",
       description1: "IT professional with hands-on experience managing critical infrastructure in the regulated banking sector. I troubleshoot enterprise systems, maintain production websites, automate repetitive workflows, and build internal solutions using AI-assisted development.",
-      description2: "My expertise spans system administration, network troubleshooting, fullstack development, and AI-augmented engineering. I treat AI tooling as a force multiplier—not a shortcut—to deliver scalable, auditable, and maintainable output under competitive timelines.",
+      description2: "Specialized in IT infrastructure, system administration, workflow automation, and AI-assisted software development within regulated financial environments.",
       requestCV: "Request CV",
       contact: "Professional Contact",
     },
@@ -24,7 +24,7 @@ export const translations = {
       title: "Experience",
       company: "BPR Dumai Kapital Lestari",
       sector: "Banking",
-      role: "IT Support — Solo IT Division",
+      role: "IT Infrastructure Engineer — Solo IT Division",
       period: "Oct 2025 – Present",
       responsibilities: [
         "Remediated Rootkit Ninja malware outbreak — cleaned 68 infected files, 14 fake sitemaps, eliminated cron-job persistence that auto-regenerated backdoors",
@@ -39,6 +39,7 @@ export const translations = {
       title: "Skills & Technology",
       frontend: "Frontend",
       backend: "Backend",
+      infrastructure: "Infrastructure",
       aiWorkflow: "AI Workflow",
     },
     projects: {
@@ -48,6 +49,9 @@ export const translations = {
         subtitle: "Enterprise Banking Platform",
         confidential: "CONFIDENTIAL",
         description: "Rebuilt the entire banking website from legacy Joomla to React 19 with Vite, Tailwind CSS, and Supabase. Handled everything solo — architecture, UI/UX, routing, admin panel, and OJK compliance requirements. Built customer complaint portal, credit simulation calculator, product catalog (RIPLAY), and dynamic admin pages for berita, kegiatan, laporan, pengumuman, and lowongan. Integrated EmailJS for contact forms and Recharts for data visualization. AI-assisted workflow used for spec drafting and component scaffolding, significantly cutting development time.",
+        desc1: "Rebuilt legacy Joomla site to React 19 + Vite + Tailwind + Supabase — solo end-to-end",
+        desc2: "Built customer complaint portal, credit simulator, product catalog (RIPLAY), admin pages",
+        desc3: "AI-assisted development for spec drafting & scaffolding — significantly accelerated delivery",
         securityNote: "⚠ Disclosure Notice: This project operates under a banking institution's information security policy. Source code, infrastructure details, and internal system architecture are classified under client NDA and financial sector confidentiality protocols. Available for technical discussion in a controlled setting upon request.",
       },
       todoFree: {
@@ -117,6 +121,8 @@ export const translations = {
       whatsapp: "WhatsApp",
       whatsappText: "Quick Communication",
       cta: "Discuss Collaboration",
+      availability: "Available for",
+      availableItems: ["Full-time", "Pekanbaru", "Remote", "Hybrid"],
     },
   },
   id: {
@@ -130,13 +136,13 @@ export const translations = {
     },
     hero: {
       greeting: "Halo, Saya Rocky",
-      title: "IT Support Engineer",
-      subtitle: "Automation · AI-Assisted Development · Infrastruktur",
+      title: "IT Infrastructure Engineer",
+      subtitle: "Infrastruktur · Automation · AI-Assisted Development",
     },
     about: {
       title: "Tentang Saya",
       description1: "Profesional IT dengan pengalaman langsung mengelola infrastruktur kritis di sektor perbankan yang terregulasi. Saya melakukan troubleshooting sistem enterprise, memelihara website produksi, mengotomatisasi alur kerja repetitif, dan membangun solusi internal dengan AI-assisted development.",
-      description2: "Keahlian saya mencakup administrasi sistem, troubleshooting jaringan, pengembangan fullstack, dan rekayasa berbantuan AI. Saya menggunakan AI tooling sebagai force multiplier—bukan jalan pintas—untuk menghasilkan output yang scalable, auditable, dan maintainable.",
+      description2: "Spesialisasi di infrastruktur IT, administrasi sistem, otomatisasi workflow, dan pengembangan software berbantuan AI di lingkungan keuangan terregulasi.",
       requestCV: "Minta CV",
       contact: "Kontak Profesional",
     },
@@ -144,7 +150,7 @@ export const translations = {
       title: "Pengalaman",
       company: "BPR Dumai Kapital Lestari",
       sector: "Perbankan",
-      role: "IT Support — Divisi IT Tunggal",
+      role: "IT Infrastructure Engineer — Divisi IT Tunggal",
       period: "Okt 2025 – Sekarang",
       responsibilities: [
         "Menangani outbreak malware Rootkit Ninja — membersihkan 68 file terinfeksi, 14 sitemap palsu, mengeliminasi cron-job persistence yang auto-regenerasi backdoor",
@@ -159,6 +165,7 @@ export const translations = {
       title: "Keahlian & Teknologi",
       frontend: "Frontend",
       backend: "Backend",
+      infrastructure: "Infrastruktur",
       aiWorkflow: "AI Workflow",
     },
     projects: {
@@ -168,6 +175,9 @@ export const translations = {
         subtitle: "Platform Perbankan Enterprise",
         confidential: "RAHASIA",
         description: "Membangun ulang seluruh website bank dari Joomla legacy ke React 19 dengan Vite, Tailwind CSS, dan Supabase. Semua dikerjakan sendiri — arsitektur, UI/UX, routing, admin panel, dan kepatuhan OJK. Membuat portal pengaduan nasabah, kalkulator simulasi kredit, katalog produk (RIPLAY), serta halaman admin dinamis untuk berita, kegiatan, laporan, pengumuman, dan lowongan. Integrasi EmailJS untuk form kontak dan Recharts untuk visualisasi data. AI-assisted workflow dipakai untuk spec drafting dan component scaffolding, mempercepat waktu pengembangan secara signifikan.",
+        desc1: "Membangun ulang website Joomla legacy ke React 19 + Vite + Tailwind + Supabase — solo end-to-end",
+        desc2: "Membuat portal pengaduan, simulator kredit, katalog produk (RIPLAY), halaman admin",
+        desc3: "AI-assisted development untuk spec drafting & scaffolding — mempercepat delivery secara signifikan",
         securityNote: "⚠ Catatan Keterbukaan: Proyek ini beroperasi di bawah kebijakan keamanan informasi institusi perbankan. Source code, detail infrastruktur, dan arsitektur sistem internal diklasifikasikan di bawah NDA klien dan protokol kerahasiaan sektor keuangan. Tersedia untuk diskusi teknis dalam setting terkontrol atas permintaan.",
       },
       todoFree: {
@@ -237,6 +247,8 @@ export const translations = {
       whatsapp: "WhatsApp",
       whatsappText: "Komunikasi Cepat",
       cta: "Diskusi Kolaborasi",
+      availability: "Tersedia untuk",
+      availableItems: ["Full-time", "Pekanbaru", "Remote", "Hybrid"],
     },
   },
 };
