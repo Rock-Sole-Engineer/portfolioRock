@@ -17,7 +17,7 @@ export const translations = {
       title: "About Me",
       description1: "IT professional with hands-on experience managing critical infrastructure in the regulated banking sector. I troubleshoot enterprise systems, maintain production websites, automate repetitive workflows, and build internal solutions using AI-assisted development.",
       description2: "Specialized in IT infrastructure, system administration, workflow automation, and AI-assisted software development within regulated financial environments.",
-      requestCV: "Request CV",
+      requestCV: "Download CV",
       contact: "Professional Contact",
     },
     experience: {
@@ -32,7 +32,7 @@ export const translations = {
         "Rebuilt banking website from the ground up using React 19, Vite, Tailwind CSS, and Supabase — replacing legacy Joomla platform",
         "Manage SIAB (Sistem Informasi Aplikasi Bank) — enforced password policy, account lockout rules, and session timeout compliance",
         "Hardened server security — implemented .htaccess firewall, mod_evasive, Fail2ban, and PHP rate limiting against brute-force and bot attacks",
-        "Handle IT infrastructure — hosting management (cPanel/IDwebhost), network troubleshooting, file sharing, and system recovery",
+        "Managed day-to-day IT infrastructure including hosting administration (cPanel/IDwebhost), internal networking, file services, backup strategy, and production system recovery",
       ],
     },
     skills: {
@@ -143,7 +143,7 @@ export const translations = {
       title: "Tentang Saya",
       description1: "Profesional IT dengan pengalaman langsung mengelola infrastruktur kritis di sektor perbankan yang terregulasi. Saya melakukan troubleshooting sistem enterprise, memelihara website produksi, mengotomatisasi alur kerja repetitif, dan membangun solusi internal dengan AI-assisted development.",
       description2: "Spesialisasi di infrastruktur IT, administrasi sistem, otomatisasi workflow, dan pengembangan software berbantuan AI di lingkungan keuangan terregulasi.",
-      requestCV: "Minta CV",
+      requestCV: "Download CV",
       contact: "Kontak Profesional",
     },
     experience: {
@@ -158,7 +158,7 @@ export const translations = {
         "Membangun ulang website bank dari nol menggunakan React 19, Vite, Tailwind CSS, dan Supabase — menggantikan platform Joomla lama",
         "Mengelola SIAB (Sistem Informasi Aplikasi Bank) — menerapkan kebijakan password, aturan account lockout, dan session timeout sesuai kepatuhan",
         "Memperkuat keamanan server — implementasi .htaccess firewall, mod_evasive, Fail2ban, dan PHP rate limiting untuk mencegah serangan brute-force dan bot",
-        "Menangani infrastruktur IT — manajemen hosting (cPanel/IDwebhost), troubleshooting jaringan, file sharing, dan pemulihan sistem",
+        "Mengelola infrastruktur IT sehari-hari termasuk administrasi hosting (cPanel/IDwebhost), jaringan internal, layanan file, strategi backup, dan pemulihan sistem produksi",
       ],
     },
     skills: {
