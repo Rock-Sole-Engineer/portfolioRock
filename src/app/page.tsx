@@ -148,7 +148,9 @@ export default function Home() {
                             <div className="flex-1">
                                 <div className="flex flex-wrap items-center gap-2 mb-1">
                                     <h3 className="text-xl font-semibold text-white">{t.experience.company}</h3>
-                                    <span className="text-xs px-2 py-1 bg-blue-600/20 text-blue-400 border border-blue-600/30 rounded-full">{t.experience.sector}</span>
+                                    <a href="https://bprdumaikapital.com" target="_blank" className="text-xs px-2 py-1 bg-blue-600/20 text-blue-400 border border-blue-600/30 rounded-full hover:bg-blue-600/40 transition-colors">
+                                        {t.experience.sector}
+                                    </a>
                                 </div>
                                 <p className="text-sm text-blue-400/80 font-medium mb-1">{t.experience.role}</p>
                                 <p className="text-xs text-gray-500 mb-4">{t.experience.period}</p>
