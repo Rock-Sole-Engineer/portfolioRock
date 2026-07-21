@@ -47,7 +47,7 @@ export const translations = {
         title: "BPR Dumai Kapital Lestari",
         subtitle: "Enterprise Banking Platform",
         confidential: "CONFIDENTIAL",
-        description: "Sole engineer responsible for the full system lifecycle of a regulated banking web platform under Indonesia's OJK framework. Designed the information architecture to enforce least-privilege data exposure—ensuring no sensitive customer or transactional data surfaces on the public-facing layer. Implemented UI/UX flows aligned with LPS compliance requirements and institutional trust standards. Accelerated end-to-end delivery by 40% by integrating an AI-Assisted Development workflow for spec drafting, component scaffolding, and QA iteration—without compromising regulatory or security requirements.",
+        description: "Rebuilt the entire banking website from legacy Joomla to React 19 with Vite, Tailwind CSS, and Supabase. Handled everything solo — architecture, UI/UX, routing, admin panel, and OJK compliance requirements. Built customer complaint portal, credit simulation calculator, product catalog (RIPLAY), and dynamic admin pages for berita, kegiatan, laporan, pengumuman, and lowongan. Integrated EmailJS for contact forms and Recharts for data visualization. AI-assisted workflow used for spec drafting and component scaffolding, significantly cutting development time.",
         securityNote: "⚠ Disclosure Notice: This project operates under a banking institution's information security policy. Source code, infrastructure details, and internal system architecture are classified under client NDA and financial sector confidentiality protocols. Available for technical discussion in a controlled setting upon request.",
       },
       todoFree: {
@@ -167,7 +167,7 @@ export const translations = {
         title: "BPR Dumai Kapital Lestari",
         subtitle: "Platform Perbankan Enterprise",
         confidential: "RAHASIA",
-        description: "Satu-satunya engineer yang bertanggung jawab atas seluruh siklus hidup sistem platform web perbankan terregulasi di bawah kerangka OJK Indonesia. Merancang arsitektur informasi dengan prinsip least-privilege—memastikan tidak ada data nasabah atau transaksi sensitif yang terekspos di lapisan publik. Mengimplementasikan alur UI/UX sesuai persyaratan kepatuhan LPS dan standar kepercayaan institusional. Mempercepat delivery end-to-end sebesar 40% dengan mengintegrasikan workflow AI-Assisted Development untuk drafting spesifikasi, scaffolding komponen, dan iterasi QA—tanpa mengorbankan persyaratan regulasi maupun keamanan.",
+        description: "Membangun ulang seluruh website bank dari Joomla legacy ke React 19 dengan Vite, Tailwind CSS, dan Supabase. Semua dikerjakan sendiri — arsitektur, UI/UX, routing, admin panel, dan kepatuhan OJK. Membuat portal pengaduan nasabah, kalkulator simulasi kredit, katalog produk (RIPLAY), serta halaman admin dinamis untuk berita, kegiatan, laporan, pengumuman, dan lowongan. Integrasi EmailJS untuk form kontak dan Recharts untuk visualisasi data. AI-assisted workflow dipakai untuk spec drafting dan component scaffolding, mempercepat waktu pengembangan secara signifikan.",
         securityNote: "⚠ Catatan Keterbukaan: Proyek ini beroperasi di bawah kebijakan keamanan informasi institusi perbankan. Source code, detail infrastruktur, dan arsitektur sistem internal diklasifikasikan di bawah NDA klien dan protokol kerahasiaan sektor keuangan. Tersedia untuk diskusi teknis dalam setting terkontrol atas permintaan.",
       },
       todoFree: {
