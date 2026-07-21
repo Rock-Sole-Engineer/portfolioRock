@@ -15,15 +15,18 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://my-portofolio-eta-seven.vercel.app";
+
 export const metadata: Metadata = {
-  title: "Rocky | IT Support Specialist | Fullstack Developer | AI-Assisted Development Specialist",
-  description: "IT Professional with experience managing critical infrastructure in the banking sector. Specializing in fullstack development with AI-Assisted Development methodology for high-quality project delivery acceleration.",
-  keywords: "IT Support, Fullstack Developer, AI-Assisted Development, Prompt Engineering, JavaScript, React, Next.js, Laravel, PHP, Banking Infrastructure, Enterprise Solutions",
+  metadataBase: new URL(siteUrl),
+  title: "Rocky | IT Support Engineer | Automation & AI-Assisted Development",
+  description: "IT professional with hands-on experience managing critical infrastructure in the regulated banking sector. Building automation, internal tools, and production-ready web solutions with AI-assisted workflows.",
+  keywords: "IT Support, Automation, AI-Assisted Development, Banking Infrastructure, JavaScript, React, Next.js, Laravel, PHP, Troubleshooting",
   authors: [{ name: "Rocky" }],
   openGraph: {
-    title: "Rocky | IT Support Specialist | Fullstack Developer",
-    description: "IT Professional specializing in fullstack development and AI-assisted development workflow",
-    url: "https://my-portofolio-eta-seven.vercel.app",
+    title: "Rocky | IT Support Engineer",
+    description: "IT professional in banking infrastructure automation and AI-assisted development",
+    url: siteUrl,
     siteName: "Rocky Portfolio",
     type: "website",
   },
@@ -35,7 +38,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

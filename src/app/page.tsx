@@ -1,7 +1,6 @@
 'use client';
 
-import { SpeedInsights } from '@vercel/speed-insights/next';
-import { CheckSquare, Newspaper, Wallet, Mail, Github, Linkedin, MessageCircle, Briefcase, FileText, Users, Shield, Building2, TrendingDown, Search, X, ChevronRight } from 'lucide-react';
+import { CheckSquare, Newspaper, Wallet, Mail, Github, Linkedin, MessageCircle, Briefcase, FileText, Users, Shield, Building2, TrendingDown, Search, X, ChevronRight, Menu, Monitor, Server, Network, Wrench, Terminal, Braces, Cpu } from 'lucide-react';
 import Image from 'next/image';
 import { useState } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -10,6 +9,7 @@ import LanguageToggle from '@/components/LanguageToggle';
 export default function Home() {
     const { t } = useLanguage();
     const [seoModalOpen, setSeoModalOpen] = useState(false);
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
     return (
         <main className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-800 text-white">
@@ -22,13 +22,16 @@ export default function Home() {
                             Rocky.dev
                         </div>
 
-                        {/* Navigation Links */}
+                        {/* Navigation Links - Desktop */}
                         <div className="hidden md:flex space-x-8">
                             <a href="#home" className="text-gray-300 hover:text-white transition-colors">
                                 {t.nav.home}
                             </a>
                             <a href="#about" className="text-gray-300 hover:text-white transition-colors">
                                 {t.nav.about}
+                            </a>
+                            <a href="#experience" className="text-gray-300 hover:text-white transition-colors">
+                                {t.nav.experience}
                             </a>
                             <a href="#skills" className="text-gray-300 hover:text-white transition-colors">
                                 {t.nav.skills}
@@ -47,26 +50,57 @@ export default function Home() {
                             
                             {/* Mobile Menu Button */}
                             <div className="md:hidden">
-                                <button className="text-gray-400 hover:text-white">
-                                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                                    </svg>
+                                <button
+                                    onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                                    className="text-gray-400 hover:text-white transition-colors"
+                                    aria-label="Toggle menu"
+                                >
+                                    <Menu size={24} />
                                 </button>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                {/* Mobile Drawer */}
+                {mobileMenuOpen && (
+                    <div className="md:hidden border-t border-gray-700 bg-gray-900/95 backdrop-blur-md">
+                        <div className="container mx-auto px-4 py-4 flex flex-col space-y-3">
+                            <a href="#home" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.home}
+                            </a>
+                            <a href="#about" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.about}
+                            </a>
+                            <a href="#experience" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.experience}
+                            </a>
+                            <a href="#skills" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.skills}
+                            </a>
+                            <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.projects}
+                            </a>
+                            <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="text-gray-300 hover:text-white transition-colors py-2">
+                                {t.nav.contact}
+                            </a>
+                        </div>
+                    </div>
+                )}
             </nav>
 
             {/* Main Container */}
             <div className="container mx-auto px-4 py-16 pt-20">
                 {/* Hero Section */}
-                <section id="home" className="text-center mb-20">
+                <section id="home" className="text-center mb-20 pt-16">
                     <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent">
                         {t.hero.greeting}
                     </h1>
-                    <p className="text-xl text-gray-300">
+                    <p className="text-xl text-gray-300 mb-2">
                         {t.hero.title}
+                    </p>
+                    <p className="text-base text-gray-400">
+                        {t.hero.subtitle}
                     </p>
                 </section>
 
@@ -97,6 +131,36 @@ export default function Home() {
                                 <MessageCircle size={18} />
                                 {t.about.contact}
                             </a>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Experience Section */}
+                <section id="experience" className="mb-20">
+                    <h2 className="text-3xl font-bold mb-6 text-center">
+                        {t.experience.title}
+                    </h2>
+                    <div className="bg-gray-800/50 rounded-lg p-6 backdrop-blur-sm border border-blue-600/20">
+                        <div className="flex items-start gap-4">
+                            <div className="hidden md:flex w-12 h-12 rounded-lg bg-blue-600/20 items-center justify-center shrink-0">
+                                <Building2 className="text-blue-400" size={24} />
+                            </div>
+                            <div className="flex-1">
+                                <div className="flex flex-wrap items-center gap-2 mb-1">
+                                    <h3 className="text-xl font-semibold text-white">{t.experience.company}</h3>
+                                    <span className="text-xs px-2 py-1 bg-blue-600/20 text-blue-400 border border-blue-600/30 rounded-full">{t.experience.sector}</span>
+                                </div>
+                                <p className="text-sm text-blue-400/80 font-medium mb-1">{t.experience.role}</p>
+                                <p className="text-xs text-gray-500 mb-4">{t.experience.period}</p>
+                                <ul className="space-y-2">
+                                    {t.experience.responsibilities.map((resp: string, i: number) => (
+                                        <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                                            <span className="text-green-400 mt-0.5 shrink-0">▹</span>
+                                            {resp}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -486,7 +550,6 @@ export default function Home() {
                 </div>
             )}
 
-            <SpeedInsights />
         </main>
     );
 }
